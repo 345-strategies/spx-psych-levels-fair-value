@@ -27,9 +27,9 @@ The same script is published on TradingView as **SPX Psych Levels + Fair Value f
 ## The grid
 
 - **Span** scales with the expected daily range (ADR-14 by default; ADR-10, VIX, VIX1D or VIX9D selectable), or a fixed number of levels per side.
-- With 50s on, each session's grid is one evenly spaced 50-point ladder centred on the 100 nearest price, with the same number of 100s each side, so every day has the same shape. Turning on 25s fills every gap in it.
+- With 50s on, each session's grid is one evenly spaced 50-point ladder centered on the 100 nearest price, with the same number of 100s each side, so every day has the same shape. Turning on 25s fills every gap in it.
 - **Session Anchored** (default) holds the basis captured at the session open: 18:00 New York for futures, the first bar of the day for SPY. **Live Basis** re-projects the levels as the basis moves.
-- **Re-centre Grid on Trend** rebuilds the grid if price moves more than 100 SPX points from its centre.
+- **Re-centre Grid on Trend** rebuilds the grid if price moves more than 100 SPX points from its center.
 - **Sessions to Show** (1 to 41, default 3: the current session plus the two before it) keeps earlier sessions' grids, faded, each drawn only across its own session. TradingView allows 500 lines per script, so on long lookbacks the oldest sessions drop off first.
 
 ## Fair value (ES / MES)
@@ -59,7 +59,7 @@ The 09:30 New York cash open plus and minus the average high-low range of the pr
 - **ES / MES** keep the last valid cash envelope overnight until a new one is ready. It is not reset at the 18:00 futures open.
 - **SPY** shows the envelope only during the cash session and clears it at the close, including early closes.
 
-It is a descriptive range reference, not a probability.
+Use it as a typical daily range reference, not a forecast.
 
 ## Info table
 
@@ -69,7 +69,7 @@ Optional rows: SPX equivalent of the current price, nearest levels above and bel
 
 A second group, **Info Table: Model (ES/MES)**, adds the carry model's inputs: the model fair value, the observed basis and its gap to the model, the rate breakdown (Treasury rate + funding spread + seasonal premium), the Treasury curve (fixed estimates marked *), days to expiry, and the dividend yield estimate.
 
-A **Check** row appears in amber only when the basis or rate can't be trusted, for example while waiting for SPX data or when the rate is an estimate. Untick every row to hide the table.
+A **Check** row appears in amber only when the basis or rate can't be trusted, for example while waiting for SPX data or when the rate is an estimate. Uncheck every row to hide the table.
 
 ## Tests
 
